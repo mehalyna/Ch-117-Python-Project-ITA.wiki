@@ -7,3 +7,4 @@
 * which HTML tags did you use
 * OOP
 * SQL
+* decorators
