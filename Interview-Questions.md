@@ -8,3 +8,4 @@
 * which HTML tags did you use
 * OOP
 * SQL, NOSQL
+* Flask vs Django
