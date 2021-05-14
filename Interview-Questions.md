@@ -6,5 +6,4 @@
 * microservices
 * which HTML tags did you use
 * OOP
-* SQL
-* decorators
+* SQL, NOSQL
