@@ -10,6 +10,8 @@
 * OOP
 * SQL, NOSQL
 * Flask vs Django
-* CAP theoreme
+* CAP theorem
 * tests
 * with
+* Put, patch
+* REST API
