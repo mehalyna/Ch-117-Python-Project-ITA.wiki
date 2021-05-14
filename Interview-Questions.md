@@ -2,4 +2,8 @@
 * Magic methods
 * @staticmethod
 * SOLID
-* CAP theorem
+* docker
+* microservices
+* which HTML tags did you use
+* OOP
+* SQL
