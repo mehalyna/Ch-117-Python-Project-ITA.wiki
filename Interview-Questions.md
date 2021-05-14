@@ -2,6 +2,7 @@
 * Magic methods
 * decorators
 * @staticmethod
+* call method
 * SOLID
 * docker
 * microservices
