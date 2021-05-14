@@ -9,3 +9,4 @@
 * OOP
 * SQL, NOSQL
 * Flask vs Django
+* CAP theoreme
