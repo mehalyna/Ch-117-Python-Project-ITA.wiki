@@ -1,5 +1,6 @@
 # Questions:
 * Magic methods
+* decorators
 * @staticmethod
 * SOLID
 * docker
