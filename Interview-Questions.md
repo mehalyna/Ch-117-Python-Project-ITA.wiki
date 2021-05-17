@@ -15,3 +15,4 @@
 * with
 * Put, patch
 * REST API
+* Коды ответа HTTP
