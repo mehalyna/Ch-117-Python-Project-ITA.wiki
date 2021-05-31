@@ -1,5 +1,6 @@
 # Questions:
 * Magic methods
+* MRO method resolution order
 * decorators
 * @staticmethod
 * call method
@@ -16,3 +17,4 @@
 * Put, patch
 * REST API
 * Коды ответа HTTP
+
