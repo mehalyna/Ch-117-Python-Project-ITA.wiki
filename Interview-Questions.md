@@ -18,3 +18,19 @@
 * REST API
 * Коды ответа HTTP
 
+* Abstraction
+* Patterns 
+* CI / CD
+* Estimation 
+* SDLC
+* Database normalization
+* Python scope
+* Map, zip, enumerate
+* Generator
+* Decorator
+* Inner function
+* Regex
+* Exception
+* Standard library Python
+* Refactoring
+* Tests
