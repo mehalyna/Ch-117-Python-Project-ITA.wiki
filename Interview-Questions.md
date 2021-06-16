@@ -1,7 +1,6 @@
 # Questions:
 * Magic methods
 * MRO method resolution order
-* decorators
 * @staticmethod
 * call method
 * SOLID
@@ -12,7 +11,6 @@
 * SQL, NOSQL
 * Flask vs Django
 * CAP theorem
-* tests
 * with
 * Put, patch
 * REST API
