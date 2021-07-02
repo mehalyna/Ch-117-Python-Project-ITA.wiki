@@ -26,7 +26,7 @@
 * Map, zip, enumerate
 * Generator
 * Decorator
-* Inner function
+* Inner function (Closure)
 * Regex
 * Exception
 * Standard library Python
